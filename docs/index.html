@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Should a crypto fund buy AAVE and hold it for two years?</title>
+<meta name="description" content="An investor-lens case on the AAVE token rebuilt from public data: return and risk against Bitcoin, protocol revenue and buybacks, valuation against lending peers, and a check of every number on the original deck.">
+<!-- Generated from docs/index.template.html by tools/render.py. Every number comes from reports/results.json. -->
+<style>
+  :root { --ink: #191919; --ink2: #666666; --accent: #1d5fb0; --deep: #0f2f57; --card: #f3f6fa; --line: #dde3ea; --bg: #ffffff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #e8ecf0; --ink2: #a8b2bd; --accent: #7fb2ee; --card: #18212b; --line: #2a3644; --bg: #0f151c; }
+    figure img { background: #fff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.6 "Segoe UI", system-ui, -apple-system, Arial, sans-serif; color: var(--ink); background: var(--bg); }
+  h1, h2, h3 { font-family: Cambria, Georgia, serif; line-height: 1.2; }
+  a { color: var(--accent); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  header.hero { background: #0f2f57; color: #fff; padding: 64px 0 48px; }
+  .hero h1 { font-size: clamp(32px, 5vw, 50px); margin: 0 0 12px; }
+  .hero p.lead { font-size: 20px; color: #e3ecf7; max-width: 780px; margin: 0 0 26px; }
+  .hero .meta { color: #a9c4e6; font-size: 15px; }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 24px; }
+  .btn { display: inline-block; padding: 11px 18px; border-radius: 8px; font-weight: 600; text-decoration: none; font-size: 15px; }
+  .btn.primary { background: #f47230; color: #191919; }
+  .btn.ghost { border: 1.5px solid #a9c4e6; color: #fff; }
+  nav.toc { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
+  nav.toc .wrap { display: flex; gap: 22px; overflow-x: auto; padding: 12px 24px; font-size: 15px; white-space: nowrap; }
+  nav.toc a { text-decoration: none; color: var(--ink2); }
+  section { padding: 48px 0 8px; }
+  section h2 { font-size: 30px; margin: 0 0 8px; }
+  p.sub { color: var(--ink2); max-width: 800px; margin-top: 0; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin: 24px 0; }
+  .stat { background: var(--card); border-radius: 12px; padding: 20px; }
+  .stat .n { font-family: Cambria, Georgia, serif; font-size: 40px; font-weight: 700; color: var(--accent); line-height: 1.1; }
+  .stat .l { font-weight: 700; }
+  .stat .s { color: var(--ink2); font-size: 15px; }
+  table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 15px; }
+  th { text-align: left; background: #0f2f57; color: #fff; padding: 9px 11px; font-weight: 600; }
+  td { padding: 9px 11px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .scroll { overflow-x: auto; }
+  figure { margin: 24px 0; }
+  figure img { width: 100%; border-radius: 10px; border: 1px solid var(--line); display: block; }
+  figcaption { color: var(--ink2); font-size: 14px; margin-top: 8px; }
+  .note { background: var(--card); border-left: 4px solid #f47230; border-radius: 8px; padding: 16px 20px; margin: 24px 0; }
+  code { font-size: 15px; }
+  footer { margin-top: 56px; padding: 28px 0 44px; border-top: 1px solid var(--line); color: var(--ink2); font-size: 14px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1>Should a crypto fund buy AAVE and hold it for two years?</h1>
+    <p class="lead">An investor-lens case rebuilt from public data, with every number on the original deck checked twice:
+      against the data I pulled at the time and against a fresh pull.</p>
+    <div class="btns">
+      <a class="btn primary" href="#results">See the results</a>
+      <a class="btn ghost" href="https://github.com/ShubhamOzza/blockchain-aave-token-investment-case">Code on GitHub</a>
+    </div>
+    <p class="meta">Blockchain and Digital Assets, UT Dallas, Fall 2026: Assignment 5 and the final project, rebuilt after submission.</p>
+  </div>
+</header>
+<nav class="toc"><div class="wrap">
+  <a href="#results">Results</a><a href="#risk">Return and risk</a><a href="#protocol">Protocol</a>
+  <a href="#value">Valuation</a><a href="#followup">A month later</a><a href="#check">Deck check</a><a href="#claims">Claims</a>
+</div></nav>
+<main class="wrap">
+<section id="results">
+  <h2>Results</h2>
+  <div class="stats">
+    <div class="stat"><div class="n">-50%</div><div class="l">AAVE over the deck year</div><div class="s">Bitcoin -35%</div></div>
+    <div class="stat"><div class="n">1.29</div><div class="l">beta to Bitcoin</div><div class="s">95% interval 1.13 to 1.47</div></div>
+    <div class="stat"><div class="n">15.1x</div><div class="l">market cap over revenue</div><div class="s">peer median 13.5x</div></div>
+    <div class="stat"><div class="n">62/62</div><div class="l">deck numbers reproduce</div><div class="s">28 on re-pulled data</div></div>
+  </div>
+  <p>The deck said "Watch. Not yet." A month later none of its three buy triggers is met, so that answer stands.</p>
+</section>
+<section id="risk">
+  <h2>Return and risk</h2>
+  <figure><img src="figures/fig1_value_of_1.png" alt="Value of one dollar in AAVE and Bitcoin"></figure>
+  <div class="scroll"><table><thead><tr><th>Measure</th><th>AAVE, deck window</th><th>Bitcoin, deck window</th><th>AAVE, A5 window</th><th>Bitcoin, A5 window</th></tr></thead><tbody><tr><td>Total return</td><td>-49.5%</td><td>-34.7%</td><td>-39.5%</td><td>-29.0%</td></tr><tr><td>Annualized return</td><td>-49.6%</td><td>-34.8%</td><td>-39.6%</td><td>-29.1%</td></tr><tr><td>Annualized volatility</td><td>83.6%</td><td>44.4%</td><td>83.9%</td><td>44.6%</td></tr><tr><td>Maximum drawdown</td><td>-69.9%</td><td>-39.6%</td><td>-69.9%</td><td>-39.6%</td></tr><tr><td>Sharpe ratio (rf 4%)</td><td>-0.64</td><td>-0.87</td><td>-0.52</td><td>-0.74</td></tr></tbody></table></div>
+</section>
+<section id="protocol">
+  <h2>The protocol</h2>
+  <figure><img src="figures/fig2_supplied_borrowed.png" alt="Aave supplied and borrowed, weekly"></figure>
+  <figure><img src="figures/fig3_monthly_fees.png" alt="Aave monthly fees and holder payouts"></figure>
+</section>
+<section id="value">
+  <h2>Valuation against lending peers</h2>
+  <figure><img src="figures/fig4_peer_multiples.png" alt="Market cap over trailing revenue by protocol"></figure>
+  <div class="scroll"><table><thead><tr><th>Protocol</th><th>Market cap ($bn)</th><th>12-month revenue ($m)</th><th>Market cap / revenue</th></tr></thead><tbody><tr><td>Maple</td><td>0.08</td><td>15.0</td><td>5.1x</td></tr><tr><td>Sky (Maker)</td><td>1.10</td><td>191.8</td><td>5.7x</td></tr><tr><td>Spark</td><td>0.04</td><td>4.3</td><td>10.1x</td></tr><tr><td>Aave</td><td>1.42</td><td>93.8</td><td>15.1x</td></tr><tr><td>Kamino</td><td>0.14</td><td>8.2</td><td>16.9x</td></tr><tr><td>Fluid</td><td>0.12</td><td>6.0</td><td>20.5x</td></tr><tr><td>Compound</td><td>0.18</td><td>3.2</td><td>55.3x</td></tr><tr><td>Morpho</td><td>1.12</td><td>0.0</td><td>no revenue</td></tr></tbody></table></div>
+</section>
+<section id="followup"><h2>The deck's triggers a month later</h2><div class="scroll"><table><thead><tr><th>Trigger in the deck</th><th>Value at follow-up</th><th>Threshold</th><th>Met</th></tr></thead><tbody><tr><td>Buybacks restart and show on-chain for a full quarter</td><td>0 days with buybacks since the deck</td><td>a full quarter</td><td>no</td></tr><tr><td>Supplied back to the pre-hack level, with fees above the monthly bar</td><td>$23.6bn supplied; $76.4m fees in 30 days</td><td>$44.4bn and $60m</td><td>no</td></tr><tr><td>Price falls to 10x trailing revenue per token</td><td>$90.63</td><td>$68.30</td><td>no</td></tr><tr><td>Avoid: Aave V4 fails to grow past its deck-day deposits</td><td>$1.03bn</td><td>$0.9bn</td><td>no</td></tr></tbody></table></div></section>
+<section id="check"><h2>Deck numbers that move on re-pulled data</h2><div class="scroll"><table><thead><tr><th>ID</th><th>Deck says</th><th>Archived pull</th><th>Re-pulled</th></tr></thead><tbody><tr><td>D5</td><td>$28.0B supplied, 27 Nov 2026</td><td>27.97 $bn</td><td>27.92 $bn</td></tr><tr><td>D7</td><td>$586M paid by borrowers as interest (12 months)</td><td>586.4 $m</td><td>582.1 $m</td></tr><tr><td>D8</td><td>$84.7M kept by the protocol</td><td>84.69 $m</td><td>93.75 $m</td></tr><tr><td>D9</td><td>kept by the protocol (14.4%)</td><td>14.44 %</td><td>16.10 %</td></tr><tr><td>D17</td><td>Market cap / 12-month revenue, Sky (Maker): 5.9x</td><td>5.90 x</td><td>5.75 x</td></tr><tr><td>D18</td><td>Market cap / 12-month revenue, Spark: 9.8x</td><td>9.76 x</td><td>10.09 x</td></tr><tr><td>D19</td><td>Market cap / 12-month revenue, Aave: 16.8x</td><td>16.79 x</td><td>15.14 x</td></tr><tr><td>D22</td><td>Market cap / 12-month revenue, Compound: 55.5x</td><td>55.47 x</td><td>55.35 x</td></tr><tr><td>D23</td><td>At $92.08</td><td>92.080 $</td><td>91.927 $</td></tr><tr><td>D25</td><td>20.5x the last 90 days of revenue annualized</td><td>20.47 x</td><td>18.26 x</td></tr><tr><td>D33</td><td>-59% monthly fees</td><td>-58.6 %</td><td>-55.4 %</td></tr><tr><td>D34</td><td>$96M in Nov 2025</td><td>96.1 $m</td><td>89.5 $m</td></tr><tr><td>D37</td><td>Total return, AAVE (deck window)</td><td>-50.36 %</td><td>-49.55 %</td></tr><tr><td>D38</td><td>Total return, Bitcoin (deck window)</td><td>-34.78 %</td><td>-34.71 %</td></tr><tr><td>D39</td><td>Annualized volatility, AAVE (deck window)</td><td>84.05 %</td><td>83.60 %</td></tr><tr><td>D40</td><td>Annualized volatility, Bitcoin (deck window)</td><td>44.16 %</td><td>44.43 %</td></tr><tr><td>D43</td><td>Sharpe ratio, AAVE</td><td>-0.648</td><td>-0.642</td></tr><tr><td>D44</td><td>Sharpe ratio, Bitcoin</td><td>-0.880</td><td>-0.873</td></tr><tr><td>D45</td><td>Total return, A5 window, AAVE</td><td>-37.94 %</td><td>-39.50 %</td></tr><tr><td>D46</td><td>Total return, A5 window, Bitcoin</td><td>-30.87 %</td><td>-29.01 %</td></tr><tr><td>D48</td><td>Beta to BTC</td><td>1.303</td><td>1.287</td></tr><tr><td>D49</td><td>1-day 95% VaR</td><td>6.46 %</td><td>6.45 %</td></tr><tr><td>D55</td><td>17x trailing revenue</td><td>16.8 x</td><td>15.1 x</td></tr><tr><td>D56</td><td>20x the current run rate</td><td>20.5 x</td><td>18.3 x</td></tr><tr><td>D57</td><td>Price falls to about $55, which is 10x trailing revenue</td><td>54.8 $</td><td>60.7 $</td></tr><tr><td>A1</td><td>A5 total return, AAVE</td><td>-37.942 %</td><td>-39.502 %</td></tr><tr><td>A2</td><td>A5 total return, BTC</td><td>-30.874 %</td><td>-29.007 %</td></tr><tr><td>A3</td><td>A5 annualized volatility, AAVE</td><td>84.424 %</td><td>83.915 %</td></tr><tr><td>A4</td><td>A5 annualized volatility, BTC</td><td>44.249 %</td><td>44.592 %</td></tr><tr><td>A6</td><td>A5 maximum drawdown, BTC</td><td>-39.560 %</td><td>-39.586 %</td></tr><tr><td>A8</td><td>AAVE largest 7-day gain +64.7%</td><td>64.68 %</td><td>64.88 %</td></tr><tr><td>A9</td><td>AAVE largest 7-day loss -31.3%</td><td>-31.34 %</td><td>-31.43 %</td></tr><tr><td>A10</td><td>BTC largest 7-day gain +24.3%</td><td>24.34 %</td><td>24.39 %</td></tr><tr><td>A11</td><td>BTC largest 7-day loss -25.8%</td><td>-25.82 %</td><td>-25.85 %</td></tr></tbody></table></div></section>
+<section id="claims"><h2>Claims registered before the data</h2><div class="scroll"><table><thead><tr><th>Claim</th><th>Statement</th><th>Holds</th></tr></thead><tbody><tr><td>c1</td><td>At least 80% of the deck&#x27;s numbers reproduce from re-pulled data to their printed precision</td><td>no</td></tr><tr><td>c2</td><td>AAVE lost more than BTC and had the deeper drawdown, in both the A5 and the deck windows</td><td>yes</td></tr><tr><td>c3</td><td>AAVE&#x27;s beta to BTC is above 1 (95% bootstrap interval above 1) in the deck window</td><td>yes</td></tr><tr><td>c4</td><td>AAVE&#x27;s market cap to trailing revenue is above the median of the peers that have revenue</td><td>yes</td></tr><tr><td>c5</td><td>None of the deck&#x27;s three buy triggers is met at the follow-up date</td><td>yes</td></tr><tr><td>c6</td><td>Return metrics from yfinance agree with my archived CoinGecko series within 1 percentage point</td><td>yes</td></tr></tbody></table></div></section>
+</main>
+<footer><div class="wrap">Shubham Oza. Every number on this page is rendered from reports/results.json. Not investment advice.</div></footer>
+</body>
+</html>

@@ -1,0 +1,1526 @@
+{
+ "q": {
+  "fees_1y": 582148049.26,
+  "rev_1y": 93750410.43,
+  "hold_1y": 16183848.0,
+  "take_rate": 0.1610422134870524,
+  "days_without_buyback": 223,
+  "rev_runrate": 77732500.77777778,
+  "fees_nov25": 89454341.0,
+  "fees_oct26": 39930986.0,
+  "fees_month_change": -0.5536160061812987,
+  "sup_now": 27918768999.0,
+  "bor_now": 11332212855.0,
+  "sup_1y": 52890643349.0,
+  "sup_prehack": 44350628076.0,
+  "sup_post_week": 26985700033.0,
+  "sup_change_1y": -0.4721416259814155,
+  "sup_hack_change": -0.391537364775154,
+  "v4_tvl_deck": 900758441.0,
+  "price": 91.92698394319278,
+  "mcap": 1419512567.5043979,
+  "circ_share": 0.9651087380811929,
+  "eco_reserve": 558230.6040822372,
+  "eco_share": 0.03488941275513983,
+  "staked_share": 0.15412126856064184,
+  "usdc_supply_apr": 0.03002048096453123,
+  "usdc_borrow_apr": 0.04236717705657063,
+  "mc_rev_1y": 15.141401098870878,
+  "mc_rev_run": 18.261506490862946,
+  "mc_hold_1y": 87.71168435988758,
+  "price_at_10x": 60.71233655520026,
+  "mc_rev|Aave": 15.141401098870878,
+  "mcap_peer|Aave": 1419512567.5043979,
+  "mc_rev|Sky (Maker)": 5.7475017993581865,
+  "mcap_peer|Sky (Maker)": 1102531803.904791,
+  "mc_rev|Maple": 5.090532384660374,
+  "mcap_peer|Maple": 76287257.96385847,
+  "mc_rev|Spark": 10.086502488420546,
+  "mcap_peer|Spark": 43100099.19863795,
+  "mc_rev|Kamino": 16.91456525626037,
+  "mcap_peer|Kamino": 138855624.19691133,
+  "mc_rev|Fluid": 20.471812058213192,
+  "mcap_peer|Fluid": 122001006.50387536,
+  "mc_rev|Compound": 55.34678717905164,
+  "mcap_peer|Compound": 178805847.83252513,
+  "mc_rev|Morpho": NaN,
+  "mcap_peer|Morpho": 1120128357.6590629,
+  "a5": {
+   "AAVE": {
+    "start": "2025-11-22",
+    "end": "2026-11-21",
+    "n": 365,
+    "total": -0.395015799013151,
+    "ann": -0.3958504880243766,
+    "vol": 0.8391509129644443,
+    "mdd": -0.699475130810842,
+    "mdd_date": "2026-06-06",
+    "sharpe": -0.5193946420014728
+   },
+   "BTC": {
+    "start": "2025-11-22",
+    "end": "2026-11-21",
+    "n": 365,
+    "total": -0.2900737794866447,
+    "ann": -0.29074164268791114,
+    "vol": 0.44591617826960145,
+    "mdd": -0.39586025707840944,
+    "mdd_date": "2026-06-30",
+    "sharpe": -0.7417125881625769
+   }
+  },
+  "deck": {
+   "AAVE": {
+    "start": "2025-11-29",
+    "end": "2026-11-28",
+    "n": 365,
+    "total": -0.495454588048589,
+    "ann": -0.49640193442016667,
+    "vol": 0.8360083310919062,
+    "mdd": -0.699475130810842,
+    "mdd_date": "2026-06-06",
+    "sharpe": -0.641622714117663
+   },
+   "BTC": {
+    "start": "2025-11-29",
+    "end": "2026-11-28",
+    "n": 365,
+    "total": -0.34705256889550073,
+    "ann": -0.3478167490983073,
+    "vol": 0.444341145147862,
+    "mdd": -0.39586025707840944,
+    "mdd_date": "2026-06-30",
+    "sharpe": -0.8727905424316597
+   }
+  },
+  "deck_corr": 0.6838577438138532,
+  "beta": 1.2866482821883378,
+  "var95": 0.06445345600091383,
+  "a5_corr": 0.6857510153517916,
+  "a5_week": {
+   "AAVE": {
+    "max": 0.6487802650934529,
+    "max_date": "2026-08-23",
+    "min": -0.31430699689226504,
+    "min_date": "2026-02-05"
+   },
+   "BTC": {
+    "max": 0.24389756150572217,
+    "max_date": "2026-08-21",
+    "min": -0.2585037643145256,
+    "min_date": "2026-02-05"
+   }
+  },
+  "sleeve_loss": -839370.1569730104
+ },
+ "archived_q": {
+  "fees_1y": 586381136.26,
+  "rev_1y": 84690595.43,
+  "hold_1y": 16183540.0,
+  "take_rate": 0.14442926314131702,
+  "days_without_buyback": 223,
+  "rev_runrate": 69460254.33333334,
+  "fees_nov25": 96098640.0,
+  "fees_oct26": 39753845.0,
+  "fees_month_change": -0.5863225015463278,
+  "sup_now": 27968965257.0,
+  "bor_now": 11332200691.0,
+  "sup_1y": 52890643349.0,
+  "sup_prehack": 44350628076.0,
+  "sup_post_week": 26985700033.0,
+  "sup_change_1y": -0.47119256855232017,
+  "sup_hack_change": -0.391537364775154,
+  "v4_tvl_deck": 906560816.32163,
+  "price": 92.08,
+  "mcap": 1421822007,
+  "circ_share": 0.9651087380811928,
+  "eco_reserve": 558230.6040822372,
+  "eco_share": 0.03488941275513983,
+  "staked_share": 0.15412126856064184,
+  "usdc_supply_apr": 0.03002048096453123,
+  "usdc_borrow_apr": 0.04236717705657063,
+  "mc_rev_1y": 16.78842851181971,
+  "mc_rev_run": 20.4695767478306,
+  "mc_hold_1y": 87.85605664768029,
+  "price_at_10x": 54.845241841854474,
+  "mc_rev|Aave": 16.78842851181971,
+  "mcap_peer|Aave": 1421822007,
+  "mc_rev|Sky (Maker)": 5.896918177702618,
+  "mcap_peer|Sky (Maker)": 1097303140,
+  "mc_rev|Maple": 5.083464793667144,
+  "mcap_peer|Maple": 76182786,
+  "mc_rev|Spark": 9.760139826037012,
+  "mcap_peer|Spark": 43229787,
+  "mc_rev|Kamino": 16.91246527995182,
+  "mcap_peer|Kamino": 138838385,
+  "mc_rev|Fluid": 20.49993606659545,
+  "mcap_peer|Fluid": 122165802,
+  "mc_rev|Compound": 55.46591166344459,
+  "mcap_peer|Compound": 178856599,
+  "mc_rev|Morpho": NaN,
+  "mcap_peer|Morpho": 1122043067,
+  "deck": {
+   "AAVE": {
+    "start": "2025-11-29",
+    "end": "2026-11-28",
+    "n": 365,
+    "total": -0.503644453387692,
+    "ann": -0.5045986958980733,
+    "vol": 0.8404836988496703,
+    "mdd": -0.6994767939003617,
+    "mdd_date": "2026-06-07",
+    "sharpe": -0.6479586655201516
+   },
+   "BTC": {
+    "start": "2025-11-29",
+    "end": "2026-11-28",
+    "n": 365,
+    "total": -0.34782607867840243,
+    "ann": -0.3485914748789348,
+    "vol": 0.44160352549636966,
+    "mdd": -0.39559503586815503,
+    "mdd_date": "2026-07-01",
+    "sharpe": -0.8799555538922647
+   }
+  },
+  "deck_corr": 0.6847628206162552,
+  "beta": 1.3032776123319576,
+  "var95": 0.06462141702883253,
+  "sleeve_loss": -839372.1526804339,
+  "a5": {
+   "AAVE": {
+    "start": "2025-11-22",
+    "end": "2026-11-21",
+    "n": 365,
+    "total": -0.379418847491343,
+    "ann": -0.38023171735804095,
+    "vol": 0.8442398346435184,
+    "mdd": -0.6994767939003617,
+    "mdd_date": "2026-06-07",
+    "sharpe": -0.49776343180428634
+   },
+   "BTC": {
+    "start": "2025-11-22",
+    "end": "2026-11-21",
+    "n": 365,
+    "total": -0.308739676697832,
+    "ann": -0.3094405303068736,
+    "vol": 0.4424919519028268,
+    "mdd": -0.3955950358681549,
+    "mdd_date": "2026-07-01",
+    "sharpe": -0.7897104767763374
+   }
+  },
+  "a5_corr": 0.6863743006443593,
+  "a5_week": {
+   "AAVE": {
+    "max": 0.6468100663961462,
+    "min": -0.3134203502046725
+   },
+   "BTC": {
+    "max": 0.24344940089068579,
+    "min": -0.2582074262269579
+   }
+  }
+ },
+ "peers": [
+  {
+   "name": "Aave",
+   "mcap": 1419512567.5043979,
+   "rev_1y": 93750410.43,
+   "mc_rev": 15.141401098870878
+  },
+  {
+   "name": "Sky (Maker)",
+   "mcap": 1102531803.904791,
+   "rev_1y": 191828005.0,
+   "mc_rev": 5.7475017993581865
+  },
+  {
+   "name": "Maple",
+   "mcap": 76287257.96385847,
+   "rev_1y": 14986106.01,
+   "mc_rev": 5.090532384660374
+  },
+  {
+   "name": "Spark",
+   "mcap": 43100099.19863795,
+   "rev_1y": 4273047.0,
+   "mc_rev": 10.086502488420546
+  },
+  {
+   "name": "Kamino",
+   "mcap": 138855624.19691133,
+   "rev_1y": 8209234.0,
+   "mc_rev": 16.91456525626037
+  },
+  {
+   "name": "Fluid",
+   "mcap": 122001006.50387536,
+   "rev_1y": 5959463.0,
+   "mc_rev": 20.471812058213192
+  },
+  {
+   "name": "Compound",
+   "mcap": 178805847.83252513,
+   "rev_1y": 3230645.48,
+   "mc_rev": 55.34678717905164
+  },
+  {
+   "name": "Morpho",
+   "mcap": 1120128357.6590629,
+   "rev_1y": 0.0,
+   "mc_rev": null
+  }
+ ],
+ "peer_median": 13.500533872340458,
+ "beta_ci": [
+  1.1326011203479724,
+  1.472494108235547
+ ],
+ "beta_ci_block": [
+  1.146597372004176,
+  1.4641732454668377
+ ],
+ "source_gap": {
+  "AAVE": {
+   "total": 0.8189865339103042,
+   "vol": 0.4475367757764137,
+   "mdd": 0.0001663089519654548
+  },
+  "BTC": {
+   "total": 0.07735097829016935,
+   "vol": 0.2737619651492329,
+   "mdd": 0.026522121025440715
+  },
+  "max_pp": 0.8189865339103042,
+  "archived": {
+   "AAVE": {
+    "start": "2025-11-29",
+    "end": "2026-11-28",
+    "n": 365,
+    "total": -0.503644453387692,
+    "ann": -0.5045986958980733,
+    "vol": 0.8404836988496703,
+    "mdd": -0.6994767939003617,
+    "mdd_date": "2026-06-07",
+    "sharpe": -0.6479586655201516
+   },
+   "BTC": {
+    "start": "2025-11-29",
+    "end": "2026-11-28",
+    "n": 365,
+    "total": -0.34782607867840243,
+    "ann": -0.3485914748789348,
+    "vol": 0.44160352549636966,
+    "mdd": -0.39559503586815503,
+    "mdd_date": "2026-07-01",
+    "sharpe": -0.8799555538922647
+   }
+  },
+  "max_price_gap_pct": 23.434418440830473
+ },
+ "followup": {
+  "last_full_day": "2026-12-30",
+  "buyback_days": 0,
+  "buyback_usd": 0.0,
+  "sup": 23609495405.0,
+  "sup_day": "2026-12-30",
+  "fees_30d": 76393995.0,
+  "price": 90.62786374462807,
+  "mcap": 1399948405.436606,
+  "rev_1y": 105506647.43,
+  "price_at_10x": 68.30138903909445,
+  "v4_tvl": 1030413630.0,
+  "buy_buyback": false,
+  "buy_supplied": false,
+  "buy_price": false,
+  "avoid_v4": false,
+  "n_buy": 0
+ },
+ "verdicts": {
+  "D1": "not re-checked",
+  "D2": "not re-checked",
+  "D3": "matches",
+  "D4": "matches",
+  "D5": "differs",
+  "D6": "matches",
+  "D7": "differs",
+  "D8": "differs",
+  "D9": "differs",
+  "D10": "matches",
+  "D11": "matches",
+  "D12": "matches",
+  "D13": "matches",
+  "D14": "matches",
+  "D15": "matches",
+  "D16": "matches",
+  "D17": "differs",
+  "D18": "differs",
+  "D19": "differs",
+  "D20": "matches",
+  "D21": "matches",
+  "D22": "differs",
+  "D23": "differs",
+  "D24": "matches",
+  "D25": "differs",
+  "D26": "matches",
+  "D27": "matches",
+  "D28": "matches",
+  "D29": "matches",
+  "D30": "matches",
+  "D31": "matches",
+  "D32": "matches",
+  "D33": "differs",
+  "D34": "differs",
+  "D35": "matches",
+  "D36": "not re-checked",
+  "D37": "differs",
+  "D38": "differs",
+  "D39": "differs",
+  "D40": "differs",
+  "D41": "matches",
+  "D42": "matches",
+  "D43": "differs",
+  "D44": "differs",
+  "D45": "differs",
+  "D46": "differs",
+  "D47": "matches",
+  "D48": "differs",
+  "D49": "differs",
+  "D50": "matches",
+  "D51": "not re-checked",
+  "D52": "not re-checked",
+  "D53": "not re-checked",
+  "D54": "not re-checked",
+  "D55": "differs",
+  "D56": "differs",
+  "D57": "differs",
+  "D58": "matches",
+  "A1": "differs",
+  "A2": "differs",
+  "A3": "differs",
+  "A4": "differs",
+  "A5": "matches",
+  "A6": "differs",
+  "A7": "matches",
+  "A8": "differs",
+  "A9": "differs",
+  "A10": "differs",
+  "A11": "differs"
+ },
+ "claims": {
+  "c1": false,
+  "c2": true,
+  "c3": true,
+  "c4": true,
+  "c5": true,
+  "c6": true
+ },
+ "figures": {
+  "value": "figures/fig1_value_of_1.png",
+  "supplied": "figures/fig2_supplied_borrowed.png",
+  "fees": "figures/fig3_monthly_fees.png",
+  "multiples": "figures/fig4_peer_multiples.png"
+ },
+ "tables": {
+  "deck_check": {
+   "columns": [
+    "ID",
+    "Where",
+    "Deck says",
+    "Archived pull",
+    "Re-pulled",
+    "Verdict (archived)",
+    "Verdict (re-pulled)"
+   ],
+   "rows": [
+    {
+     "ID": "D1",
+     "Where": "Slide 2",
+     "Deck says": "Broker margin loan at about 5.38% (Interactive Brokers)",
+     "Archived pull": "Interactive Brokers margin rates page (2026)",
+     "Re-pulled": "",
+     "Verdict (archived)": "not re-checked",
+     "Verdict (re-pulled)": "not re-checked"
+    },
+    {
+     "ID": "D2",
+     "Where": "Slide 2",
+     "Deck says": "Celsius froze withdrawals in 2022 while owing users $4.7B",
+     "Archived pull": "CNBC (2022)",
+     "Re-pulled": "",
+     "Verdict (archived)": "not re-checked",
+     "Verdict (re-pulled)": "not re-checked"
+    },
+    {
+     "ID": "D3",
+     "Where": "Slide 2",
+     "Deck says": "Lenders deposit USDC, earn 3.0%",
+     "Archived pull": "3.00 %",
+     "Re-pulled": "3.00 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D4",
+     "Where": "Slide 2",
+     "Deck says": "Borrow USDC at 4.24%",
+     "Archived pull": "4.237 %",
+     "Re-pulled": "4.237 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D5",
+     "Where": "Slide 2",
+     "Deck says": "$28.0B supplied, 27 Nov 2026",
+     "Archived pull": "27.97 $bn",
+     "Re-pulled": "27.92 $bn",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D6",
+     "Where": "Slide 2",
+     "Deck says": "$11.3B borrowed",
+     "Archived pull": "11.33 $bn",
+     "Re-pulled": "11.33 $bn",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D7",
+     "Where": "Slide 4",
+     "Deck says": "$586M paid by borrowers as interest (12 months)",
+     "Archived pull": "586.4 $m",
+     "Re-pulled": "582.1 $m",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D8",
+     "Where": "Slide 4",
+     "Deck says": "$84.7M kept by the protocol",
+     "Archived pull": "84.69 $m",
+     "Re-pulled": "93.75 $m",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D9",
+     "Where": "Slide 4",
+     "Deck says": "kept by the protocol (14.4%)",
+     "Archived pull": "14.44 %",
+     "Re-pulled": "16.10 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D10",
+     "Where": "Slide 4",
+     "Deck says": "$16.2M spent buying back AAVE",
+     "Archived pull": "16.18 $m",
+     "Re-pulled": "16.18 $m",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D11",
+     "Where": "Slide 4",
+     "Deck says": "$0 bought back since 19 April 2026 (223 days)",
+     "Archived pull": "223.0 days",
+     "Re-pulled": "223.0 days",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D12",
+     "Where": "Slide 4",
+     "Deck says": "96.5% of the 16M tokens already circulate",
+     "Archived pull": "96.51 %",
+     "Re-pulled": "96.51 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D13",
+     "Where": "Slide 4",
+     "Deck says": "558k (3.5%) sit in the ecosystem reserve",
+     "Archived pull": "558.2 thousand AAVE",
+     "Re-pulled": "558.2 thousand AAVE",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D14",
+     "Where": "Slide 4",
+     "Deck says": "558k (3.5%) sit in the ecosystem reserve",
+     "Archived pull": "3.49 %",
+     "Re-pulled": "3.49 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D15",
+     "Where": "Slide 4",
+     "Deck says": "15.4% is staked",
+     "Archived pull": "15.41 %",
+     "Re-pulled": "15.41 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D16",
+     "Where": "Slide 4",
+     "Deck says": "Market cap / 12-month revenue, Maple: 5.1x",
+     "Archived pull": "5.08 x",
+     "Re-pulled": "5.09 x",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D17",
+     "Where": "Slide 4",
+     "Deck says": "Market cap / 12-month revenue, Sky (Maker): 5.9x",
+     "Archived pull": "5.90 x",
+     "Re-pulled": "5.75 x",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D18",
+     "Where": "Slide 4",
+     "Deck says": "Market cap / 12-month revenue, Spark: 9.8x",
+     "Archived pull": "9.76 x",
+     "Re-pulled": "10.09 x",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D19",
+     "Where": "Slide 4",
+     "Deck says": "Market cap / 12-month revenue, Aave: 16.8x",
+     "Archived pull": "16.79 x",
+     "Re-pulled": "15.14 x",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D20",
+     "Where": "Slide 4",
+     "Deck says": "Market cap / 12-month revenue, Kamino: 16.9x",
+     "Archived pull": "16.91 x",
+     "Re-pulled": "16.91 x",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D21",
+     "Where": "Slide 4",
+     "Deck says": "Market cap / 12-month revenue, Fluid: 20.5x",
+     "Archived pull": "20.50 x",
+     "Re-pulled": "20.47 x",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D22",
+     "Where": "Slide 4",
+     "Deck says": "Market cap / 12-month revenue, Compound: 55.5x",
+     "Archived pull": "55.47 x",
+     "Re-pulled": "55.35 x",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D23",
+     "Where": "Slide 4",
+     "Deck says": "At $92.08",
+     "Archived pull": "92.080 $",
+     "Re-pulled": "91.927 $",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D24",
+     "Where": "Slide 4",
+     "Deck says": "AAVE's $1.42B market cap",
+     "Archived pull": "1.422 $bn",
+     "Re-pulled": "1.420 $bn",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D25",
+     "Where": "Slide 4",
+     "Deck says": "20.5x the last 90 days of revenue annualized",
+     "Archived pull": "20.47 x",
+     "Re-pulled": "18.26 x",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D26",
+     "Where": "Slide 4",
+     "Deck says": "88x what holders actually received",
+     "Archived pull": "87.9 x",
+     "Re-pulled": "87.7 x",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D27",
+     "Where": "Slide 4",
+     "Deck says": "Morpho ($1.12B) shows no revenue yet",
+     "Archived pull": "1.122 $bn",
+     "Re-pulled": "1.120 $bn",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D28",
+     "Where": "Slide 5",
+     "Deck says": "-47% total supplied",
+     "Archived pull": "-47.1 %",
+     "Re-pulled": "-47.2 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D29",
+     "Where": "Slide 5",
+     "Deck says": "$52.9B a year ago",
+     "Archived pull": "52.89 $bn",
+     "Re-pulled": "52.89 $bn",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D30",
+     "Where": "Slide 5",
+     "Deck says": "-39% in the week after the KelpDAO hack",
+     "Archived pull": "-39.2 %",
+     "Re-pulled": "-39.2 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D31",
+     "Where": "Slide 5",
+     "Deck says": "($44.4B to ...)",
+     "Archived pull": "44.35 $bn",
+     "Re-pulled": "44.35 $bn",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D32",
+     "Where": "Slide 5",
+     "Deck says": "(... to $27.0B)",
+     "Archived pull": "26.99 $bn",
+     "Re-pulled": "26.99 $bn",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D33",
+     "Where": "Slide 5",
+     "Deck says": "-59% monthly fees",
+     "Archived pull": "-58.6 %",
+     "Re-pulled": "-55.4 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D34",
+     "Where": "Slide 5",
+     "Deck says": "$96M in Nov 2025",
+     "Archived pull": "96.1 $m",
+     "Re-pulled": "89.5 $m",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D35",
+     "Where": "Slide 5",
+     "Deck says": "$40M in Oct 2026",
+     "Archived pull": "39.8 $m",
+     "Re-pulled": "39.9 $m",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D36",
+     "Where": "Slide 5",
+     "Deck says": "KelpDAO hack on 18 April 2026",
+     "Archived pull": "The Defiant (2026); Crypto Briefing (2026)",
+     "Re-pulled": "",
+     "Verdict (archived)": "not re-checked",
+     "Verdict (re-pulled)": "not re-checked"
+    },
+    {
+     "ID": "D37",
+     "Where": "Slide 6",
+     "Deck says": "Total return, AAVE (deck window)",
+     "Archived pull": "-50.36 %",
+     "Re-pulled": "-49.55 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D38",
+     "Where": "Slide 6",
+     "Deck says": "Total return, Bitcoin (deck window)",
+     "Archived pull": "-34.78 %",
+     "Re-pulled": "-34.71 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D39",
+     "Where": "Slide 6",
+     "Deck says": "Annualized volatility, AAVE (deck window)",
+     "Archived pull": "84.05 %",
+     "Re-pulled": "83.60 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D40",
+     "Where": "Slide 6",
+     "Deck says": "Annualized volatility, Bitcoin (deck window)",
+     "Archived pull": "44.16 %",
+     "Re-pulled": "44.43 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D41",
+     "Where": "Slide 6",
+     "Deck says": "Maximum drawdown, AAVE (deck window)",
+     "Archived pull": "-69.95 %",
+     "Re-pulled": "-69.95 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D42",
+     "Where": "Slide 6",
+     "Deck says": "Maximum drawdown, Bitcoin (deck window)",
+     "Archived pull": "-39.56 %",
+     "Re-pulled": "-39.59 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D43",
+     "Where": "Slide 6",
+     "Deck says": "Sharpe ratio, AAVE",
+     "Archived pull": "-0.648",
+     "Re-pulled": "-0.642",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D44",
+     "Where": "Slide 6",
+     "Deck says": "Sharpe ratio, Bitcoin",
+     "Archived pull": "-0.880",
+     "Re-pulled": "-0.873",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D45",
+     "Where": "Slide 6",
+     "Deck says": "Total return, A5 window, AAVE",
+     "Archived pull": "-37.94 %",
+     "Re-pulled": "-39.50 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D46",
+     "Where": "Slide 6",
+     "Deck says": "Total return, A5 window, Bitcoin",
+     "Archived pull": "-30.87 %",
+     "Re-pulled": "-29.01 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D47",
+     "Where": "Slide 6",
+     "Deck says": "Correlation with BTC",
+     "Archived pull": "0.685",
+     "Re-pulled": "0.684",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D48",
+     "Where": "Slide 6",
+     "Deck says": "Beta to BTC",
+     "Archived pull": "1.303",
+     "Re-pulled": "1.287",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D49",
+     "Where": "Slide 6",
+     "Deck says": "1-day 95% VaR",
+     "Archived pull": "6.46 %",
+     "Re-pulled": "6.45 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D50",
+     "Where": "Slide 6",
+     "Deck says": "On a $1.2M position the worst point was a paper loss of about $839k",
+     "Archived pull": "839.4 $k",
+     "Re-pulled": "839.4 $k",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "D51",
+     "Where": "Slide 7",
+     "Deck says": "Aave puts the bad debt at $124M to $230M",
+     "Archived pull": "Crypto Briefing (2026)",
+     "Re-pulled": "",
+     "Verdict (archived)": "not re-checked",
+     "Verdict (re-pulled)": "not re-checked"
+    },
+    {
+     "ID": "D52",
+     "Where": "Slide 7",
+     "Deck says": "Misconfigured price cap liquidated 34 positions ($862k, later refunded)",
+     "Archived pull": "The Defiant (2026)",
+     "Re-pulled": "",
+     "Verdict (archived)": "not re-checked",
+     "Verdict (re-pulled)": "not re-checked"
+    },
+    {
+     "ID": "D53",
+     "Where": "Slide 7",
+     "Deck says": "30,000 ETH credit line from Mantle; one estimate is 473 days",
+     "Archived pull": "Mantle (2026); KuCoin News (2026)",
+     "Re-pulled": "",
+     "Verdict (archived)": "not re-checked",
+     "Verdict (re-pulled)": "not re-checked"
+    },
+    {
+     "ID": "D54",
+     "Where": "Slide 7",
+     "Deck says": "SEC closed its four-year probe in December 2025",
+     "Archived pull": "Decrypt (2025)",
+     "Re-pulled": "",
+     "Verdict (archived)": "not re-checked",
+     "Verdict (re-pulled)": "not re-checked"
+    },
+    {
+     "ID": "D55",
+     "Where": "Slide 8",
+     "Deck says": "17x trailing revenue",
+     "Archived pull": "16.8 x",
+     "Re-pulled": "15.1 x",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D56",
+     "Where": "Slide 8",
+     "Deck says": "20x the current run rate",
+     "Archived pull": "20.5 x",
+     "Re-pulled": "18.3 x",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D57",
+     "Where": "Slide 8",
+     "Deck says": "Price falls to about $55, which is 10x trailing revenue",
+     "Archived pull": "54.8 $",
+     "Re-pulled": "60.7 $",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "D58",
+     "Where": "Slide 8",
+     "Deck says": "Aave V4 ... the $0.9B it holds today",
+     "Archived pull": "0.91 $bn",
+     "Re-pulled": "0.90 $bn",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "A1",
+     "Where": "Assignment 5",
+     "Deck says": "A5 total return, AAVE",
+     "Archived pull": "-37.942 %",
+     "Re-pulled": "-39.502 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "A2",
+     "Where": "Assignment 5",
+     "Deck says": "A5 total return, BTC",
+     "Archived pull": "-30.874 %",
+     "Re-pulled": "-29.007 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "A3",
+     "Where": "Assignment 5",
+     "Deck says": "A5 annualized volatility, AAVE",
+     "Archived pull": "84.424 %",
+     "Re-pulled": "83.915 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "A4",
+     "Where": "Assignment 5",
+     "Deck says": "A5 annualized volatility, BTC",
+     "Archived pull": "44.249 %",
+     "Re-pulled": "44.592 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "A5",
+     "Where": "Assignment 5",
+     "Deck says": "A5 maximum drawdown, AAVE",
+     "Archived pull": "-69.948 %",
+     "Re-pulled": "-69.948 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "A6",
+     "Where": "Assignment 5",
+     "Deck says": "A5 maximum drawdown, BTC",
+     "Archived pull": "-39.560 %",
+     "Re-pulled": "-39.586 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "A7",
+     "Where": "Assignment 5",
+     "Deck says": "Correlation of daily returns AAVE vs BTC: 0.69",
+     "Archived pull": "0.686",
+     "Re-pulled": "0.686",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "matches"
+    },
+    {
+     "ID": "A8",
+     "Where": "Assignment 5",
+     "Deck says": "AAVE largest 7-day gain +64.7%",
+     "Archived pull": "64.68 %",
+     "Re-pulled": "64.88 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "A9",
+     "Where": "Assignment 5",
+     "Deck says": "AAVE largest 7-day loss -31.3%",
+     "Archived pull": "-31.34 %",
+     "Re-pulled": "-31.43 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "A10",
+     "Where": "Assignment 5",
+     "Deck says": "BTC largest 7-day gain +24.3%",
+     "Archived pull": "24.34 %",
+     "Re-pulled": "24.39 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    },
+    {
+     "ID": "A11",
+     "Where": "Assignment 5",
+     "Deck says": "BTC largest 7-day loss -25.8%",
+     "Archived pull": "-25.82 %",
+     "Re-pulled": "-25.85 %",
+     "Verdict (archived)": "matches",
+     "Verdict (re-pulled)": "differs"
+    }
+   ]
+  },
+  "risk": {
+   "columns": [
+    "Measure",
+    "AAVE, deck window",
+    "Bitcoin, deck window",
+    "AAVE, A5 window",
+    "Bitcoin, A5 window"
+   ],
+   "rows": [
+    {
+     "Measure": "Total return",
+     "AAVE, deck window": "-49.5%",
+     "Bitcoin, deck window": "-34.7%",
+     "AAVE, A5 window": "-39.5%",
+     "Bitcoin, A5 window": "-29.0%"
+    },
+    {
+     "Measure": "Annualized return",
+     "AAVE, deck window": "-49.6%",
+     "Bitcoin, deck window": "-34.8%",
+     "AAVE, A5 window": "-39.6%",
+     "Bitcoin, A5 window": "-29.1%"
+    },
+    {
+     "Measure": "Annualized volatility",
+     "AAVE, deck window": "83.6%",
+     "Bitcoin, deck window": "44.4%",
+     "AAVE, A5 window": "83.9%",
+     "Bitcoin, A5 window": "44.6%"
+    },
+    {
+     "Measure": "Maximum drawdown",
+     "AAVE, deck window": "-69.9%",
+     "Bitcoin, deck window": "-39.6%",
+     "AAVE, A5 window": "-69.9%",
+     "Bitcoin, A5 window": "-39.6%"
+    },
+    {
+     "Measure": "Sharpe ratio (rf 4%)",
+     "AAVE, deck window": "-0.64",
+     "Bitcoin, deck window": "-0.87",
+     "AAVE, A5 window": "-0.52",
+     "Bitcoin, A5 window": "-0.74"
+    }
+   ]
+  },
+  "peers": {
+   "columns": [
+    "Protocol",
+    "Market cap ($bn)",
+    "12-month revenue ($m)",
+    "Market cap / revenue"
+   ],
+   "rows": [
+    {
+     "Protocol": "Maple",
+     "Market cap ($bn)": "0.08",
+     "12-month revenue ($m)": "15.0",
+     "Market cap / revenue": "5.1x"
+    },
+    {
+     "Protocol": "Sky (Maker)",
+     "Market cap ($bn)": "1.10",
+     "12-month revenue ($m)": "191.8",
+     "Market cap / revenue": "5.7x"
+    },
+    {
+     "Protocol": "Spark",
+     "Market cap ($bn)": "0.04",
+     "12-month revenue ($m)": "4.3",
+     "Market cap / revenue": "10.1x"
+    },
+    {
+     "Protocol": "Aave",
+     "Market cap ($bn)": "1.42",
+     "12-month revenue ($m)": "93.8",
+     "Market cap / revenue": "15.1x"
+    },
+    {
+     "Protocol": "Kamino",
+     "Market cap ($bn)": "0.14",
+     "12-month revenue ($m)": "8.2",
+     "Market cap / revenue": "16.9x"
+    },
+    {
+     "Protocol": "Fluid",
+     "Market cap ($bn)": "0.12",
+     "12-month revenue ($m)": "6.0",
+     "Market cap / revenue": "20.5x"
+    },
+    {
+     "Protocol": "Compound",
+     "Market cap ($bn)": "0.18",
+     "12-month revenue ($m)": "3.2",
+     "Market cap / revenue": "55.3x"
+    },
+    {
+     "Protocol": "Morpho",
+     "Market cap ($bn)": "1.12",
+     "12-month revenue ($m)": "0.0",
+     "Market cap / revenue": "no revenue"
+    }
+   ]
+  },
+  "followup": {
+   "columns": [
+    "Trigger in the deck",
+    "Value at follow-up",
+    "Threshold",
+    "Met"
+   ],
+   "rows": [
+    {
+     "Trigger in the deck": "Buybacks restart and show on-chain for a full quarter",
+     "Value at follow-up": "0 days with buybacks since the deck",
+     "Threshold": "a full quarter",
+     "Met": "no"
+    },
+    {
+     "Trigger in the deck": "Supplied back to the pre-hack level, with fees above the monthly bar",
+     "Value at follow-up": "$23.6bn supplied; $76.4m fees in 30 days",
+     "Threshold": "$44.4bn and $60m",
+     "Met": "no"
+    },
+    {
+     "Trigger in the deck": "Price falls to 10x trailing revenue per token",
+     "Value at follow-up": "$90.63",
+     "Threshold": "$68.30",
+     "Met": "no"
+    },
+    {
+     "Trigger in the deck": "Avoid: Aave V4 fails to grow past its deck-day deposits",
+     "Value at follow-up": "$1.03bn",
+     "Threshold": "$0.9bn",
+     "Met": "no"
+    }
+   ]
+  },
+  "timing": {
+   "columns": [
+    "Window",
+    "Asset",
+    "Total return, Yahoo same date",
+    "Total return, Yahoo shifted a day",
+    "Total return, my CoinGecko pull"
+   ],
+   "rows": [
+    {
+     "Window": "deck",
+     "Asset": "AAVE",
+     "Total return, Yahoo same date": "-49.5%",
+     "Total return, Yahoo shifted a day": "-48.5%",
+     "Total return, my CoinGecko pull": "-50.4%"
+    },
+    {
+     "Window": "deck",
+     "Asset": "BTC",
+     "Total return, Yahoo same date": "-34.7%",
+     "Total return, Yahoo shifted a day": "-34.2%",
+     "Total return, my CoinGecko pull": "-34.8%"
+    },
+    {
+     "Window": "A5",
+     "Asset": "AAVE",
+     "Total return, Yahoo same date": "-39.5%",
+     "Total return, Yahoo shifted a day": "-37.8%",
+     "Total return, my CoinGecko pull": "-37.9%"
+    },
+    {
+     "Window": "A5",
+     "Asset": "BTC",
+     "Total return, Yahoo same date": "-29.0%",
+     "Total return, Yahoo shifted a day": "-30.9%",
+     "Total return, my CoinGecko pull": "-30.9%"
+    }
+   ]
+  },
+  "claims": {
+   "columns": [
+    "Claim",
+    "Statement",
+    "Holds"
+   ],
+   "rows": [
+    {
+     "Claim": "c1",
+     "Statement": "At least 80% of the deck's numbers reproduce from re-pulled data to their printed precision",
+     "Holds": "no"
+    },
+    {
+     "Claim": "c2",
+     "Statement": "AAVE lost more than BTC and had the deeper drawdown, in both the A5 and the deck windows",
+     "Holds": "yes"
+    },
+    {
+     "Claim": "c3",
+     "Statement": "AAVE's beta to BTC is above 1 (95% bootstrap interval above 1) in the deck window",
+     "Holds": "yes"
+    },
+    {
+     "Claim": "c4",
+     "Statement": "AAVE's market cap to trailing revenue is above the median of the peers that have revenue",
+     "Holds": "yes"
+    },
+    {
+     "Claim": "c5",
+     "Statement": "None of the deck's three buy triggers is met at the follow-up date",
+     "Holds": "yes"
+    },
+    {
+     "Claim": "c6",
+     "Statement": "Return metrics from yfinance agree with my archived CoinGecko series within 1 percentage point",
+     "Holds": "yes"
+    }
+   ]
+  },
+  "differs": {
+   "columns": [
+    "ID",
+    "Deck says",
+    "Archived pull",
+    "Re-pulled"
+   ],
+   "rows": [
+    {
+     "ID": "D5",
+     "Deck says": "$28.0B supplied, 27 Nov 2026",
+     "Archived pull": "27.97 $bn",
+     "Re-pulled": "27.92 $bn"
+    },
+    {
+     "ID": "D7",
+     "Deck says": "$586M paid by borrowers as interest (12 months)",
+     "Archived pull": "586.4 $m",
+     "Re-pulled": "582.1 $m"
+    },
+    {
+     "ID": "D8",
+     "Deck says": "$84.7M kept by the protocol",
+     "Archived pull": "84.69 $m",
+     "Re-pulled": "93.75 $m"
+    },
+    {
+     "ID": "D9",
+     "Deck says": "kept by the protocol (14.4%)",
+     "Archived pull": "14.44 %",
+     "Re-pulled": "16.10 %"
+    },
+    {
+     "ID": "D17",
+     "Deck says": "Market cap / 12-month revenue, Sky (Maker): 5.9x",
+     "Archived pull": "5.90 x",
+     "Re-pulled": "5.75 x"
+    },
+    {
+     "ID": "D18",
+     "Deck says": "Market cap / 12-month revenue, Spark: 9.8x",
+     "Archived pull": "9.76 x",
+     "Re-pulled": "10.09 x"
+    },
+    {
+     "ID": "D19",
+     "Deck says": "Market cap / 12-month revenue, Aave: 16.8x",
+     "Archived pull": "16.79 x",
+     "Re-pulled": "15.14 x"
+    },
+    {
+     "ID": "D22",
+     "Deck says": "Market cap / 12-month revenue, Compound: 55.5x",
+     "Archived pull": "55.47 x",
+     "Re-pulled": "55.35 x"
+    },
+    {
+     "ID": "D23",
+     "Deck says": "At $92.08",
+     "Archived pull": "92.080 $",
+     "Re-pulled": "91.927 $"
+    },
+    {
+     "ID": "D25",
+     "Deck says": "20.5x the last 90 days of revenue annualized",
+     "Archived pull": "20.47 x",
+     "Re-pulled": "18.26 x"
+    },
+    {
+     "ID": "D33",
+     "Deck says": "-59% monthly fees",
+     "Archived pull": "-58.6 %",
+     "Re-pulled": "-55.4 %"
+    },
+    {
+     "ID": "D34",
+     "Deck says": "$96M in Nov 2025",
+     "Archived pull": "96.1 $m",
+     "Re-pulled": "89.5 $m"
+    },
+    {
+     "ID": "D37",
+     "Deck says": "Total return, AAVE (deck window)",
+     "Archived pull": "-50.36 %",
+     "Re-pulled": "-49.55 %"
+    },
+    {
+     "ID": "D38",
+     "Deck says": "Total return, Bitcoin (deck window)",
+     "Archived pull": "-34.78 %",
+     "Re-pulled": "-34.71 %"
+    },
+    {
+     "ID": "D39",
+     "Deck says": "Annualized volatility, AAVE (deck window)",
+     "Archived pull": "84.05 %",
+     "Re-pulled": "83.60 %"
+    },
+    {
+     "ID": "D40",
+     "Deck says": "Annualized volatility, Bitcoin (deck window)",
+     "Archived pull": "44.16 %",
+     "Re-pulled": "44.43 %"
+    },
+    {
+     "ID": "D43",
+     "Deck says": "Sharpe ratio, AAVE",
+     "Archived pull": "-0.648",
+     "Re-pulled": "-0.642"
+    },
+    {
+     "ID": "D44",
+     "Deck says": "Sharpe ratio, Bitcoin",
+     "Archived pull": "-0.880",
+     "Re-pulled": "-0.873"
+    },
+    {
+     "ID": "D45",
+     "Deck says": "Total return, A5 window, AAVE",
+     "Archived pull": "-37.94 %",
+     "Re-pulled": "-39.50 %"
+    },
+    {
+     "ID": "D46",
+     "Deck says": "Total return, A5 window, Bitcoin",
+     "Archived pull": "-30.87 %",
+     "Re-pulled": "-29.01 %"
+    },
+    {
+     "ID": "D48",
+     "Deck says": "Beta to BTC",
+     "Archived pull": "1.303",
+     "Re-pulled": "1.287"
+    },
+    {
+     "ID": "D49",
+     "Deck says": "1-day 95% VaR",
+     "Archived pull": "6.46 %",
+     "Re-pulled": "6.45 %"
+    },
+    {
+     "ID": "D55",
+     "Deck says": "17x trailing revenue",
+     "Archived pull": "16.8 x",
+     "Re-pulled": "15.1 x"
+    },
+    {
+     "ID": "D56",
+     "Deck says": "20x the current run rate",
+     "Archived pull": "20.5 x",
+     "Re-pulled": "18.3 x"
+    },
+    {
+     "ID": "D57",
+     "Deck says": "Price falls to about $55, which is 10x trailing revenue",
+     "Archived pull": "54.8 $",
+     "Re-pulled": "60.7 $"
+    },
+    {
+     "ID": "A1",
+     "Deck says": "A5 total return, AAVE",
+     "Archived pull": "-37.942 %",
+     "Re-pulled": "-39.502 %"
+    },
+    {
+     "ID": "A2",
+     "Deck says": "A5 total return, BTC",
+     "Archived pull": "-30.874 %",
+     "Re-pulled": "-29.007 %"
+    },
+    {
+     "ID": "A3",
+     "Deck says": "A5 annualized volatility, AAVE",
+     "Archived pull": "84.424 %",
+     "Re-pulled": "83.915 %"
+    },
+    {
+     "ID": "A4",
+     "Deck says": "A5 annualized volatility, BTC",
+     "Archived pull": "44.249 %",
+     "Re-pulled": "44.592 %"
+    },
+    {
+     "ID": "A6",
+     "Deck says": "A5 maximum drawdown, BTC",
+     "Archived pull": "-39.560 %",
+     "Re-pulled": "-39.586 %"
+    },
+    {
+     "ID": "A8",
+     "Deck says": "AAVE largest 7-day gain +64.7%",
+     "Archived pull": "64.68 %",
+     "Re-pulled": "64.88 %"
+    },
+    {
+     "ID": "A9",
+     "Deck says": "AAVE largest 7-day loss -31.3%",
+     "Archived pull": "-31.34 %",
+     "Re-pulled": "-31.43 %"
+    },
+    {
+     "ID": "A10",
+     "Deck says": "BTC largest 7-day gain +24.3%",
+     "Archived pull": "24.34 %",
+     "Re-pulled": "24.39 %"
+    },
+    {
+     "ID": "A11",
+     "Deck says": "BTC largest 7-day loss -25.8%",
+     "Archived pull": "-25.82 %",
+     "Re-pulled": "-25.85 %"
+    }
+   ]
+  }
+ },
+ "last_buyback": "2026-04-19",
+ "first_buyback": "2025-04-09",
+ "timing_spread_pp": 1.8999999999999986,
+ "prose": {
+  "n_numbers": 62,
+  "n_match": 28,
+  "n_differ": 34,
+  "n_match_arch": 62,
+  "n_differ_arch": 0,
+  "n_outside": 7,
+  "n_hold": 5,
+  "n_claims": 6,
+  "share_match": 0.45161290322580644,
+  "sleeve_usd": 1200000.0,
+  "aave_mdd": -0.699475130810842,
+  "loss_k": 839.3701569730104,
+  "both_sharpe_negative": true,
+  "fu_vs_deck_price": -0.014132087694376128,
+  "sup_gap_bn": 20.741132671,
+  "deck_AAVE_total": -0.495454588048589,
+  "deck_BTC_total": -0.34705256889550073,
+  "rev_revision": 0.10697545523207808,
+  "fees_revision": -0.007219002689955345,
+  "nov25_revision": -0.06914040614934824,
+  "mc_rev_arch": 16.78842851181971,
+  "price_at_10x_arch": 54.845241841854474,
+  "buyback_weeks_paused": 31.857142857142858,
+  "aave_vol_ratio": 1.8814560393989856,
+  "fu_fees_ok": true,
+  "fu_price_gap": 0.32688170796576865,
+  "n_peers_rev": 6,
+  "aave_rank": 4,
+  "n_deck_outside": 7
+ }
+}

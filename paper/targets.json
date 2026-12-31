@@ -1,0 +1,681 @@
+{
+ "about": "Numbers as printed in my final project deck (1 December 2026) and my Assignment 5 notebook (submitted 21 November 2026). Both are kept locally, not published. 'outside' claims cite news or vendor pages and are listed, not re-checked.",
+ "deck": {
+  "answer": "Watch. Not yet.",
+  "fund": "$40M",
+  "sleeve": "3% (about $1.2M)",
+  "snapshot_utc": "2026-11-28T21:07:54Z",
+  "a5_rf": 0.04
+ },
+ "claims": [
+  {
+   "id": "D1",
+   "where": "Slide 2",
+   "deck_text": "Broker margin loan at about 5.38% (Interactive Brokers)",
+   "kind": "outside",
+   "source": "Interactive Brokers margin rates page (2026)"
+  },
+  {
+   "id": "D2",
+   "where": "Slide 2",
+   "deck_text": "Celsius froze withdrawals in 2022 while owing users $4.7B",
+   "kind": "outside",
+   "source": "CNBC (2022)"
+  },
+  {
+   "id": "D3",
+   "where": "Slide 2",
+   "deck_text": "Lenders deposit USDC, earn 3.0%",
+   "deck": "3.0",
+   "key": "usdc_supply_apr",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "D4",
+   "where": "Slide 2",
+   "deck_text": "Borrow USDC at 4.24%",
+   "deck": "4.24",
+   "key": "usdc_borrow_apr",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "D5",
+   "where": "Slide 2",
+   "deck_text": "$28.0B supplied, 27 Nov 2026",
+   "deck": "28.0",
+   "key": "sup_now",
+   "scale": 1e-09,
+   "unit": "$bn",
+   "kind": "number"
+  },
+  {
+   "id": "D6",
+   "where": "Slide 2",
+   "deck_text": "$11.3B borrowed",
+   "deck": "11.3",
+   "key": "bor_now",
+   "scale": 1e-09,
+   "unit": "$bn",
+   "kind": "number"
+  },
+  {
+   "id": "D7",
+   "where": "Slide 4",
+   "deck_text": "$586M paid by borrowers as interest (12 months)",
+   "deck": "586",
+   "key": "fees_1y",
+   "scale": 1e-06,
+   "unit": "$m",
+   "kind": "number"
+  },
+  {
+   "id": "D8",
+   "where": "Slide 4",
+   "deck_text": "$84.7M kept by the protocol",
+   "deck": "84.7",
+   "key": "rev_1y",
+   "scale": 1e-06,
+   "unit": "$m",
+   "kind": "number"
+  },
+  {
+   "id": "D9",
+   "where": "Slide 4",
+   "deck_text": "kept by the protocol (14.4%)",
+   "deck": "14.4",
+   "key": "take_rate",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "D10",
+   "where": "Slide 4",
+   "deck_text": "$16.2M spent buying back AAVE",
+   "deck": "16.2",
+   "key": "hold_1y",
+   "scale": 1e-06,
+   "unit": "$m",
+   "kind": "number"
+  },
+  {
+   "id": "D11",
+   "where": "Slide 4",
+   "deck_text": "$0 bought back since 19 April 2026 (223 days)",
+   "deck": "223",
+   "key": "days_without_buyback",
+   "scale": 1,
+   "unit": "days",
+   "kind": "number"
+  },
+  {
+   "id": "D12",
+   "where": "Slide 4",
+   "deck_text": "96.5% of the 16M tokens already circulate",
+   "deck": "96.5",
+   "key": "circ_share",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "D13",
+   "where": "Slide 4",
+   "deck_text": "558k (3.5%) sit in the ecosystem reserve",
+   "deck": "558",
+   "key": "eco_reserve",
+   "scale": 0.001,
+   "unit": "thousand AAVE",
+   "kind": "number"
+  },
+  {
+   "id": "D14",
+   "where": "Slide 4",
+   "deck_text": "558k (3.5%) sit in the ecosystem reserve",
+   "deck": "3.5",
+   "key": "eco_share",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "D15",
+   "where": "Slide 4",
+   "deck_text": "15.4% is staked",
+   "deck": "15.4",
+   "key": "staked_share",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "D16",
+   "where": "Slide 4",
+   "deck_text": "Market cap / 12-month revenue, Maple: 5.1x",
+   "deck": "5.1",
+   "key": "mc_rev|Maple",
+   "scale": 1,
+   "unit": "x",
+   "kind": "number"
+  },
+  {
+   "id": "D17",
+   "where": "Slide 4",
+   "deck_text": "Market cap / 12-month revenue, Sky (Maker): 5.9x",
+   "deck": "5.9",
+   "key": "mc_rev|Sky (Maker)",
+   "scale": 1,
+   "unit": "x",
+   "kind": "number"
+  },
+  {
+   "id": "D18",
+   "where": "Slide 4",
+   "deck_text": "Market cap / 12-month revenue, Spark: 9.8x",
+   "deck": "9.8",
+   "key": "mc_rev|Spark",
+   "scale": 1,
+   "unit": "x",
+   "kind": "number"
+  },
+  {
+   "id": "D19",
+   "where": "Slide 4",
+   "deck_text": "Market cap / 12-month revenue, Aave: 16.8x",
+   "deck": "16.8",
+   "key": "mc_rev|Aave",
+   "scale": 1,
+   "unit": "x",
+   "kind": "number"
+  },
+  {
+   "id": "D20",
+   "where": "Slide 4",
+   "deck_text": "Market cap / 12-month revenue, Kamino: 16.9x",
+   "deck": "16.9",
+   "key": "mc_rev|Kamino",
+   "scale": 1,
+   "unit": "x",
+   "kind": "number"
+  },
+  {
+   "id": "D21",
+   "where": "Slide 4",
+   "deck_text": "Market cap / 12-month revenue, Fluid: 20.5x",
+   "deck": "20.5",
+   "key": "mc_rev|Fluid",
+   "scale": 1,
+   "unit": "x",
+   "kind": "number"
+  },
+  {
+   "id": "D22",
+   "where": "Slide 4",
+   "deck_text": "Market cap / 12-month revenue, Compound: 55.5x",
+   "deck": "55.5",
+   "key": "mc_rev|Compound",
+   "scale": 1,
+   "unit": "x",
+   "kind": "number"
+  },
+  {
+   "id": "D23",
+   "where": "Slide 4",
+   "deck_text": "At $92.08",
+   "deck": "92.08",
+   "key": "price",
+   "scale": 1,
+   "unit": "$",
+   "kind": "number"
+  },
+  {
+   "id": "D24",
+   "where": "Slide 4",
+   "deck_text": "AAVE's $1.42B market cap",
+   "deck": "1.42",
+   "key": "mcap",
+   "scale": 1e-09,
+   "unit": "$bn",
+   "kind": "number"
+  },
+  {
+   "id": "D25",
+   "where": "Slide 4",
+   "deck_text": "20.5x the last 90 days of revenue annualized",
+   "deck": "20.5",
+   "key": "mc_rev_run",
+   "scale": 1,
+   "unit": "x",
+   "kind": "number"
+  },
+  {
+   "id": "D26",
+   "where": "Slide 4",
+   "deck_text": "88x what holders actually received",
+   "deck": "88",
+   "key": "mc_hold_1y",
+   "scale": 1,
+   "unit": "x",
+   "kind": "number"
+  },
+  {
+   "id": "D27",
+   "where": "Slide 4",
+   "deck_text": "Morpho ($1.12B) shows no revenue yet",
+   "deck": "1.12",
+   "key": "mcap_peer|Morpho",
+   "scale": 1e-09,
+   "unit": "$bn",
+   "kind": "number"
+  },
+  {
+   "id": "D28",
+   "where": "Slide 5",
+   "deck_text": "-47% total supplied",
+   "deck": "-47",
+   "key": "sup_change_1y",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "D29",
+   "where": "Slide 5",
+   "deck_text": "$52.9B a year ago",
+   "deck": "52.9",
+   "key": "sup_1y",
+   "scale": 1e-09,
+   "unit": "$bn",
+   "kind": "number"
+  },
+  {
+   "id": "D30",
+   "where": "Slide 5",
+   "deck_text": "-39% in the week after the KelpDAO hack",
+   "deck": "-39",
+   "key": "sup_hack_change",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "D31",
+   "where": "Slide 5",
+   "deck_text": "($44.4B to ...)",
+   "deck": "44.4",
+   "key": "sup_prehack",
+   "scale": 1e-09,
+   "unit": "$bn",
+   "kind": "number"
+  },
+  {
+   "id": "D32",
+   "where": "Slide 5",
+   "deck_text": "(... to $27.0B)",
+   "deck": "27.0",
+   "key": "sup_post_week",
+   "scale": 1e-09,
+   "unit": "$bn",
+   "kind": "number"
+  },
+  {
+   "id": "D33",
+   "where": "Slide 5",
+   "deck_text": "-59% monthly fees",
+   "deck": "-59",
+   "key": "fees_month_change",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "D34",
+   "where": "Slide 5",
+   "deck_text": "$96M in Nov 2025",
+   "deck": "96",
+   "key": "fees_nov25",
+   "scale": 1e-06,
+   "unit": "$m",
+   "kind": "number"
+  },
+  {
+   "id": "D35",
+   "where": "Slide 5",
+   "deck_text": "$40M in Oct 2026",
+   "deck": "40",
+   "key": "fees_oct26",
+   "scale": 1e-06,
+   "unit": "$m",
+   "kind": "number"
+  },
+  {
+   "id": "D36",
+   "where": "Slide 5",
+   "deck_text": "KelpDAO hack on 18 April 2026",
+   "kind": "outside",
+   "source": "The Defiant (2026); Crypto Briefing (2026)"
+  },
+  {
+   "id": "D37",
+   "where": "Slide 6",
+   "deck_text": "Total return, AAVE (deck window)",
+   "deck": "-50.4",
+   "key": "deck.AAVE.total",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "D38",
+   "where": "Slide 6",
+   "deck_text": "Total return, Bitcoin (deck window)",
+   "deck": "-34.8",
+   "key": "deck.BTC.total",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "D39",
+   "where": "Slide 6",
+   "deck_text": "Annualized volatility, AAVE (deck window)",
+   "deck": "84.0",
+   "key": "deck.AAVE.vol",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "D40",
+   "where": "Slide 6",
+   "deck_text": "Annualized volatility, Bitcoin (deck window)",
+   "deck": "44.2",
+   "key": "deck.BTC.vol",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "D41",
+   "where": "Slide 6",
+   "deck_text": "Maximum drawdown, AAVE (deck window)",
+   "deck": "-69.9",
+   "key": "deck.AAVE.mdd",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "D42",
+   "where": "Slide 6",
+   "deck_text": "Maximum drawdown, Bitcoin (deck window)",
+   "deck": "-39.6",
+   "key": "deck.BTC.mdd",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "D43",
+   "where": "Slide 6",
+   "deck_text": "Sharpe ratio, AAVE",
+   "deck": "-0.65",
+   "key": "deck.AAVE.sharpe",
+   "scale": 1,
+   "unit": "",
+   "kind": "number"
+  },
+  {
+   "id": "D44",
+   "where": "Slide 6",
+   "deck_text": "Sharpe ratio, Bitcoin",
+   "deck": "-0.88",
+   "key": "deck.BTC.sharpe",
+   "scale": 1,
+   "unit": "",
+   "kind": "number"
+  },
+  {
+   "id": "D45",
+   "where": "Slide 6",
+   "deck_text": "Total return, A5 window, AAVE",
+   "deck": "-37.9",
+   "key": "a5.AAVE.total",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "D46",
+   "where": "Slide 6",
+   "deck_text": "Total return, A5 window, Bitcoin",
+   "deck": "-30.9",
+   "key": "a5.BTC.total",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "D47",
+   "where": "Slide 6",
+   "deck_text": "Correlation with BTC",
+   "deck": "0.68",
+   "key": "deck_corr",
+   "scale": 1,
+   "unit": "",
+   "kind": "number"
+  },
+  {
+   "id": "D48",
+   "where": "Slide 6",
+   "deck_text": "Beta to BTC",
+   "deck": "1.30",
+   "key": "beta",
+   "scale": 1,
+   "unit": "",
+   "kind": "number"
+  },
+  {
+   "id": "D49",
+   "where": "Slide 6",
+   "deck_text": "1-day 95% VaR",
+   "deck": "6.5",
+   "key": "var95",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "D50",
+   "where": "Slide 6",
+   "deck_text": "On a $1.2M position the worst point was a paper loss of about $839k",
+   "deck": "839",
+   "key": "sleeve_loss",
+   "scale": -0.001,
+   "unit": "$k",
+   "kind": "number"
+  },
+  {
+   "id": "D51",
+   "where": "Slide 7",
+   "deck_text": "Aave puts the bad debt at $124M to $230M",
+   "kind": "outside",
+   "source": "Crypto Briefing (2026)"
+  },
+  {
+   "id": "D52",
+   "where": "Slide 7",
+   "deck_text": "Misconfigured price cap liquidated 34 positions ($862k, later refunded)",
+   "kind": "outside",
+   "source": "The Defiant (2026)"
+  },
+  {
+   "id": "D53",
+   "where": "Slide 7",
+   "deck_text": "30,000 ETH credit line from Mantle; one estimate is 473 days",
+   "kind": "outside",
+   "source": "Mantle (2026); KuCoin News (2026)"
+  },
+  {
+   "id": "D54",
+   "where": "Slide 7",
+   "deck_text": "SEC closed its four-year probe in December 2025",
+   "kind": "outside",
+   "source": "Decrypt (2025)"
+  },
+  {
+   "id": "D55",
+   "where": "Slide 8",
+   "deck_text": "17x trailing revenue",
+   "deck": "17",
+   "key": "mc_rev_1y",
+   "scale": 1,
+   "unit": "x",
+   "kind": "number"
+  },
+  {
+   "id": "D56",
+   "where": "Slide 8",
+   "deck_text": "20x the current run rate",
+   "deck": "20",
+   "key": "mc_rev_run",
+   "scale": 1,
+   "unit": "x",
+   "kind": "number"
+  },
+  {
+   "id": "D57",
+   "where": "Slide 8",
+   "deck_text": "Price falls to about $55, which is 10x trailing revenue",
+   "deck": "55",
+   "key": "price_at_10x",
+   "scale": 1,
+   "unit": "$",
+   "kind": "number"
+  },
+  {
+   "id": "D58",
+   "where": "Slide 8",
+   "deck_text": "Aave V4 ... the $0.9B it holds today",
+   "deck": "0.9",
+   "key": "v4_tvl_deck",
+   "scale": 1e-09,
+   "unit": "$bn",
+   "kind": "number"
+  },
+  {
+   "id": "A1",
+   "where": "Assignment 5",
+   "deck_text": "A5 total return, AAVE",
+   "deck": "-37.94",
+   "key": "a5.AAVE.total",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "A2",
+   "where": "Assignment 5",
+   "deck_text": "A5 total return, BTC",
+   "deck": "-30.87",
+   "key": "a5.BTC.total",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "A3",
+   "where": "Assignment 5",
+   "deck_text": "A5 annualized volatility, AAVE",
+   "deck": "84.42",
+   "key": "a5.AAVE.vol",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "A4",
+   "where": "Assignment 5",
+   "deck_text": "A5 annualized volatility, BTC",
+   "deck": "44.25",
+   "key": "a5.BTC.vol",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "A5",
+   "where": "Assignment 5",
+   "deck_text": "A5 maximum drawdown, AAVE",
+   "deck": "-69.95",
+   "key": "a5.AAVE.mdd",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "A6",
+   "where": "Assignment 5",
+   "deck_text": "A5 maximum drawdown, BTC",
+   "deck": "-39.56",
+   "key": "a5.BTC.mdd",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "A7",
+   "where": "Assignment 5",
+   "deck_text": "Correlation of daily returns AAVE vs BTC: 0.69",
+   "deck": "0.69",
+   "key": "a5_corr",
+   "scale": 1,
+   "unit": "",
+   "kind": "number"
+  },
+  {
+   "id": "A8",
+   "where": "Assignment 5",
+   "deck_text": "AAVE largest 7-day gain +64.7%",
+   "deck": "64.7",
+   "key": "a5_week.AAVE.max",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "A9",
+   "where": "Assignment 5",
+   "deck_text": "AAVE largest 7-day loss -31.3%",
+   "deck": "-31.3",
+   "key": "a5_week.AAVE.min",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "A10",
+   "where": "Assignment 5",
+   "deck_text": "BTC largest 7-day gain +24.3%",
+   "deck": "24.3",
+   "key": "a5_week.BTC.max",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  },
+  {
+   "id": "A11",
+   "where": "Assignment 5",
+   "deck_text": "BTC largest 7-day loss -25.8%",
+   "deck": "-25.8",
+   "key": "a5_week.BTC.min",
+   "scale": 100,
+   "unit": "%",
+   "kind": "number"
+  }
+ ]
+}
