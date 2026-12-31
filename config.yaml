@@ -1,0 +1,65 @@
+# Settings for the AAVE investment case (Assignment 5 plus the final project). Committed before this rebuild pulled data.
+
+decision:
+  fund_usd: 40.0e6           # a realistic, not real, crypto fund
+  sleeve: 0.03               # position size considered
+  horizon_years: 2
+  deck_date: "2026-11-28"    # last full day of data on the deck
+  followup_date: "2026-12-30" # data end for checking the deck's buy and avoid triggers
+
+prices:
+  source: yfinance           # live; CoinGecko's public API no longer serves these start dates
+  tickers: {AAVE: AAVE-USD, BTC: BTC-USD}
+  a5_window: ["2025-11-22", "2026-11-21"]
+  deck_window: ["2025-11-29", "2026-11-28"]
+  risk_free: 0.04
+  days_per_year: 365         # crypto trades every day
+  var_level: 0.95
+  bootstrap: 2000
+  seed: 7
+
+protocol:
+  defillama: https://api.llama.fi
+  slug: aave
+  v4_slug: aave-v4
+  supplied_rule: tvl_plus_borrowed     # DefiLlama's lending TVL is supplied minus borrowed
+  supplied_ref_lag_days: 1             # the deck used the last complete day before deck_date
+  hack_date: "2026-04-17"              # last day before the KelpDAO rsETH exploit
+  hack_week_end: "2026-04-25"
+  runrate_days: 90
+  peers:                               # name: [CoinGecko id, DefiLlama parent slug]
+    Aave: [aave, parent#aave]
+    Sky (Maker): [sky, parent#maker]
+    Maple: [syrup, parent#maple-finance]
+    Spark: [spark-2, parent#spark]
+    Kamino: [kamino, parent#kamino-finance]
+    Fluid: [instadapp, parent#fluid]
+    Compound: [compound-governance-token, parent#compound-finance]
+    Morpho: [morpho, parent#morpho]
+
+chain:
+  rpc_url: https://eth.drpc.org
+  block: 26516336                      # the block the deck cites for its on-chain reads
+  aave_token: "0x7Fc66500c84A76Ad7e9c93437bFc5Ac33E2DDaE9"
+  ecosystem_reserve: "0x25F2226B597E8F9514B3F68F00f494cF4f286491"
+  stk_aave: "0x4da27a545c0c5B758a6BA100e3a049001de870f5"
+  pool_v3: "0x87870Bca3F3fD6335C3F4ce8392D69350B4fA4E2"
+  usdc: "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+
+triggers:                              # the deck's "what would make me buy / avoid", checked at followup_date
+  buy_buyback_quarter: true            # buybacks restart and show on-chain for a full quarter
+  buy_supplied_prehack: true           # total supplied back to the pre-hack level
+  buy_fees_month: 60.0e6               # with fees above this per month
+  buy_price_multiple: 10               # or the price falls to 10x trailing revenue per token
+  avoid_v4_floor_usd: 0.9e9            # avoid if V4 fails to grow past this
+
+check:
+  rounding_rule: half_last_digit       # a deck number matches when the rebuild is within half a unit of its last digit
+
+claims:
+  c1: "At least 80% of the deck's numbers reproduce from re-pulled data to their printed precision"
+  c2: "AAVE lost more than BTC and had the deeper drawdown, in both the A5 and the deck windows"
+  c3: "AAVE's beta to BTC is above 1 (95% bootstrap interval above 1) in the deck window"
+  c4: "AAVE's market cap to trailing revenue is above the median of the peers that have revenue"
+  c5: "None of the deck's three buy triggers is met at the follow-up date"
+  c6: "Return metrics from yfinance agree with my archived CoinGecko series within 1 percentage point"
