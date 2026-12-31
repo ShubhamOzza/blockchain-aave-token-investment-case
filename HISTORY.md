@@ -37,3 +37,10 @@ registered claim's verdict.
 
 The config key for the AAVE contract address was renamed from aave_token to aave_contract before the first commit of
 results, because the secret scanner reads "token: 0x..." as a credential. The address itself is unchanged.
+
+## Dollar amounts no longer read as math
+
+Jupyter and GitHub's notebook viewer read two dollar amounts in the same paragraph as the two ends of a formula,
+so the words between them came out in math italics with the spaces gone. `tools/make_notebook.py` now writes each
+amount with an escaped sign (`\$`), leaving code and any paragraph with real math alone. Only the markdown text
+changed; the code cells and their outputs are the ones already executed, and `--check` still passes.
